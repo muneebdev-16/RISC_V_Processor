@@ -8,12 +8,12 @@ in ModelSim and the results were compared with the RARS simulator.
 
 ## Group members and tasks
 
-| Member | Roll no | Task |
-|---|---|---|
-| Nabira Faheem | TC-005 | _fill in_ |
-| Hafsa Azam | TC-007 | _fill in_ |
-| Wajiha Waqar | TC-016 | _fill in_ |
-| Muneeb Lodhi | TC-033 | _fill in_ |
+| Member | Roll no | Task | Files |
+|---|---|---|---|
+| Nabira Faheem | TC-005 | Register file and control unit | rtl/reg_file.sv, rtl/control.sv, tb/tb_reg_file.sv, tb/tb_control.sv |
+| Wajiha Waqar | TC-016 | ALU and top module (core_top) | rtl/alu.sv, rtl/core_top.sv, tb/tb_alu.sv, tb/tb_core.sv |
+| Muneeb Lodhi | TC-033 | Data memory, instruction memory, assembly test programs, RARS verification, block diagram | rtl/data_mem.sv, rtl/instr_mem.sv, tb/tb_data_mem.sv, tb/tb_core2.sv, sw/, doc/architecture_diagram |
+| Hafsa Azam | TC-007 | Program counter, immediate generator, branch comparator, multiplexers, decoding table, report | rtl/pc.sv, rtl/imm_gen.sv, rtl/branch_comp.sv, rtl/mux.sv, tb/tb_pc.sv, tb/tb_imm_gen.sv, doc/decoding_table.xlsx, doc/verification_report.pdf |
 
 ## Folder structure
 
