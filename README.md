@@ -41,3 +41,5 @@ doc/   architecture_diagram (pdf, jpeg), decoding_table.xlsx, verification_repor
 Test 1 and Test 2 together use all 37 instructions. The final register values in
 ModelSim match the values from RARS (Compact, Text at Address 0).
 See the report in `doc/` for the tables and waveforms.
+![Full waveform of Test 1](tb/waves/core_full_wave.png)
+![Block diagram](doc/architecture_diagram.jpeg)
